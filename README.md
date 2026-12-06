@@ -43,7 +43,7 @@ alireza@2026.0.0 ~/research
 
 [![Toolchain](https://skillicons.dev/icons?i=py,java,kotlin,spring,githubactions,docker,linux,git,mysql,redis,elasticsearch,pytorch,tensorflow,idea)](https://alireza-nasirian.github.io)
 
-<details>
+<details open>
 <summary><code>gh api /users/alireza-nasirian/stats</code></summary>
 <br>
 <img src="https://github-readme-stats-alireza-nasirians-projects.vercel.app/api?username=alireza-nasirian&show_icons=true&theme=transparent&cache_seconds=1800&v=1" alt="GitHub stats" />
